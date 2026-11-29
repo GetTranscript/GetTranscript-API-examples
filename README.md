@@ -51,5 +51,5 @@ Endpoints, parameters and error responses are described in the official [API doc
 ## 🔗 Links
 
 - [Free YouTube transcript extractor](https://gettranscript.app/): web interface for single videos, no sign-up
-- [Bulk transcript extractor](https://gettranscript.app/bulk-transcript): web interface for playlists and channels, up to 100 videos per job
+- [Bulk transcript extractor](https://gettranscript.app/bulk-transcript): web interface for channels, playlists or your own list of video links, up to 100 videos per job
 - [Pricing](https://gettranscript.app/pricing): pay-as-you-go credits, 1 video = 1 credit
